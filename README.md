@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=740&lines=I+design%2C+build%2C+deploy+%26+scale+products+with+AI;Creator+of+9%2B+Live+Web+Platforms+%26+6%2B+Play+Store+Apps;Founder+at+Tarun+Music+%E2%80%94+646%2B+Licensed+Audio+Tracks;Author+%26+Producer+of+AI-Narrated+Audiobooks;Full-Stack+Engineer+shipping+from+Idea+to+Production+Solo." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=740&lines=I+design%2C+build%2C+deploy+%26+scale+products+with+AI;Creator+of+9%2B+Live+Web+Platforms+%26+7+Play+Store+Apps;Founder+at+Tarun+Music+%E2%80%94+725%2B+Licensed+Audio+Tracks;Author+%26+Producer+of+AI-Narrated+Audiobooks;Full-Stack+Engineer+shipping+from+Idea+to+Production+Solo." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -26,8 +26,8 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 
 ```txt
 🌐  Web Ecosystem     →  Creator of 9+ live platforms (News, Health, Govt Alerts, Fintech)
-📱  Mobile Apps       →  Published 6+ Android utility & entertainment apps on Google Play
-🎵  Tarun Music       →  Founder & Composer — 646+ licensed cinematic & commercial tracks
+📱  Mobile Apps       →  Published 7 Android utility & entertainment apps on Google Play
+🎵  Tarun Music       →  Founder & Composer — 725+ licensed cinematic & commercial tracks
 📖  Author & Narrator →  Mindset & somatic health literature on Somatic Library
 🎬  AI Video Studio   →  Tarun AI Creation (@tarun_ai11) — AI vlogs, stories & visual media
 ⚡  Core Philosophy   →  "I don't just write code — I build, launch, and scale complete products."
@@ -62,7 +62,7 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 
 | # | Platform | Focus & Impact | Live Link |
 |:--:|:--|:--|:--:|
-| 🎵 | **Tarun Music** | Commercial sync licensing & cinematic score catalog with 646+ tracks | [Visit Site ↗](https://www.tarunmusic.co.in/) |
+| 🎵 | **Tarun Music** | Commercial sync licensing & cinematic score catalog with 725+ tracks | [Visit Site ↗](https://www.tarunmusic.co.in/) |
 | 📰 | **Jordar Khabar** | Fast, high-traffic Hindi news portal for national and local breaking stories | [Visit Site ↗](https://www.jordarkhabar.in/) |
 | 🧘 | **Somatic Library** | Mind-body wellness portal offering guided somatic practices & nervous system tools | [Visit Site ↗](https://www.somatic-library.com/) |
 | 🏛️ | **Sarkari Updates** | Real-time government job notifications, admit cards & exam updates for job seekers | [Visit Site ↗](https://www.sarkaariupdates.in/) |
@@ -111,7 +111,7 @@ Rather than treating AI as an afterthought, I use AI as an integral force multip
 ## 🎵 Tarun Music — Commercial Audio Catalog
 
 <p align="center">
-  <img src="https://img.shields.io/badge/646%2B%20Tracks-Cinematic%20%26%20BGM-2E9EF7?style=flat-square" />
+  <img src="https://img.shields.io/badge/725%2B%20Tracks-Cinematic%20%26%20BGM-2E9EF7?style=flat-square" />
   &nbsp;
   <img src="https://img.shields.io/badge/18%2B%20Genres-Electronic%20to%20Orchestral-6366F1?style=flat-square" />
   &nbsp;
@@ -162,7 +162,7 @@ G --> H[📈 SEO, ASO & Scale]
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tarunmankar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" height="165" />
   &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tarunmankar&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=tarunmankar&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
